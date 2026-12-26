@@ -1,42 +1,42 @@
-# Leosoft ERP: My Work
+# Leosoft ERP: Çalışmalarım
 
-Leosoft ERP is a modular ERP product for restaurants and businesses, covering point of sale, finance, sales, HR and CRM. I work on it in a team during my internship at Leo Dijital.
+Leosoft ERP, restoranlar ve işletmeler için modüler bir ERP ürünüdür. Satış noktası (POS), finans, satış, İK ve CRM modüllerini kapsar. Leo Dijital'deki stajımda, ekip içinde bu ürün üzerinde çalışıyorum.
 
-> This page only describes my part. The source code belongs to the company and is private, so there is no code or screenshot here.
+> Bu sayfa yalnızca benim çalışmalarımı anlatır. Kaynak kod şirkete aittir ve gizlidir, bu yüzden burada kod veya ekran görüntüsü yoktur.
 
-## What I work on
+## Ne üzerinde çalışıyorum?
 
-I work on the **.NET MAUI desktop client** and part of the **HR module**.
+**.NET MAUI masaüstü uygulaması** ve **İK modülünün** bir bölümü üzerinde çalışıyorum.
 
-## What I did
+## Neler yaptım?
 
-- **Finance, sales and CRM screens:** built the create and update flows for customer accounts, price lists, campaigns, journal entries, sales opportunities and activities
-- **Send by email:** added the option to email quotes, orders, reconciliation letters, e-invoices and payslips from the screen
-- **HR module:** developed the server side of severance and notice pay calculations
-- **Quality:** ran the build, unit tests and architecture tests on my own machine before every change
+- **Finans, satış ve CRM ekranları:** cari hesap, fiyat listesi, kampanya, yevmiye fişi, satış fırsatı ve aktiviteler için ekleme ve güncelleme işlemlerini geliştirdim
+- **E-postayla gönderme:** teklif, sipariş, mutabakat mektubu, e-fatura ve bordro fişinin ekrandan e-postayla gönderilmesini sağladım
+- **İK modülü:** kıdem ve ihbar tazminatı hesabının sunucu tarafını geliştirdim
+- **Kalite:** her değişiklikten önce derlemeyi, birim testlerini ve mimari testleri kendi bilgisayarımda çalıştırdım
 
-## How I work
+## Nasıl çalışıyorum?
 
-- A separate Git branch and pull request for each task
-- Tasks tracked in Jira, code reviewed by the team lead
-- I read the existing code first to check whether something is already there, then deliver small changes that are easy to review
+- Her iş için ayrı Git dalı ve pull request
+- Jira ile iş takibi, ekip liderinin kod incelemesi
+- Önce mevcut kodu okuyup aradığım şeyin zaten olup olmadığına bakıyor, sonra incelemesi kolay, küçük değişiklikler teslim ediyorum
 
-## Technologies
+## Teknolojiler
 
-| Area | Technology |
+| Alan | Teknoloji |
 |---|---|
-| Language and platform | C#, .NET 10 |
-| Desktop client | .NET MAUI, MVVM (CommunityToolkit.Mvvm) |
-| Server | MediatR, FluentValidation |
-| Database | PostgreSQL |
-| Tools | Docker, Git, GitHub, Jira |
+| Dil ve platform | C#, .NET 10 |
+| Masaüstü uygulaması | .NET MAUI, MVVM (CommunityToolkit.Mvvm) |
+| Sunucu | MediatR, FluentValidation |
+| Veritabanı | PostgreSQL |
+| Araçlar | Docker, Git, GitHub, Jira |
 
-## Author
+## Yazar
 
 **Şeyma Kelleci**
 
-[Portfolio](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/%C5%9Feyma-k-411530249) · [GitHub](https://github.com/symkllci)
+[Portfolyo](https://seymakelleci.com) · [LinkedIn](https://www.linkedin.com/in/seymakelleci) · [GitHub](https://github.com/symkllci)
 
-## License and notes
+## Lisans ve notlar
 
-Leosoft ERP and its name belong to the company. The source code, customer data and internal documents are not shared here.
+Leosoft ERP ve adı şirkete aittir. Kaynak kod, müşteri verileri ve şirket içi belgeler burada paylaşılmaz.
